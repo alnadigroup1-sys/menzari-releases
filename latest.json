@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "build": 8,
-  "notes": "تصليح: الشاشة مش هتفضل مطفية لو السويتش اتداس كذا مرة ورا بعض من TeamViewer ومن الجهاز. ولو حصل، ⌃⌥⌘Esc أو إعادة فتح منظاري بترجّعها.",
-  "url": "https://raw.githubusercontent.com/alnadigroup1-sys/menzari-releases/main/Menzari-1.0.0-b8.dmg",
-  "signature": "20ImLpcbAni1UxvhO8ea+IilppdhV9TElc9O6MKfYI6hh65L+46flw49aRV/WJBjcD0aJ7NlgOqHA/ONLIuvAA=="
+  "build": 9,
+  "notes": "جديد: سهم جنب «اطفي الشاشة» ← «🔇 اطفي الشاشة واكتم الصوت»: مفيش صورة ولا صوت، وترجع بـ Esc بس.",
+  "url": "https://raw.githubusercontent.com/alnadigroup1-sys/menzari-releases/main/Menzari-1.0.0-b9.dmg",
+  "signature": "hSuqCJSBZuWXlKhTYGuLsXyapu0yRbzLhoW/sBzijoBao/eSCwMSg1R/G5GIM3l3ICGTF4+7jORM5kWdA+iNCQ=="
 }
