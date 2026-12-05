@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "build": 6,
-  "notes": "جديد: حدّد الكلام في أي برنامج (حتى Claude) ودوس على البومة فوق ← «حوّل». وتصليح رجوع الشاشة.",
-  "url": "https://raw.githubusercontent.com/alnadigroup1-sys/menzari-releases/main/Menzari-1.0.0-b6.dmg",
-  "signature": "wW0wUv8snIHQcSl0D8j0wLdtTy89MKYsB/zBAakWZfI6x2hoHlbuyqpUfGCcXwW+4Yjk7VhRVEFu86cvw0JdCg=="
+  "build": 7,
+  "notes": "جديد: اللغة الإنجليزي (الإعدادات أو البومة ← اللغة · Language). سويتش الشاشة بقى ملوّن وتحته حالة الشاشة، وبيطلع إشعار لما تطفي أو ترجع.",
+  "url": "https://raw.githubusercontent.com/alnadigroup1-sys/menzari-releases/main/Menzari-1.0.0-b7.dmg",
+  "signature": "xi0FUWxW0w/q9uXXbeSzrkIv6bUF0P6fXLq1TCpKztVDaZVZG3eFE9jsmoMGzHrTZF+XlUApgi1S03nhvBVOCA=="
 }
